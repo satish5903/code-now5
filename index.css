@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.dark {
+  width: 100%;
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dark .box {
+  width: 200px;
+  padding: 20px;
+  box-shadow:0 2px 5px gray;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  transition: all ease-in 0.25s;
+}
+.dark .box button {
+  width: 100%;
+  padding: 10px;
+  background: gray;
+  box-shadow: 0px 2px 5px gray;
+  color: black;
+  border: 2px solid gray;
+  border-radius: 5px;
+  font-size: 1.25em;
+  font-weight: 550;
+  cursor: pointer;
+  transition: all ease-in 0.25s;
+}
+.dark .box button:active {
+  scale: 0.9;
+}
+.dark .box i {
+  font-weight: 550;
+  font-size: 3.25em;
+  color: black;
+  transition: all ease-in 0.25s;
+}
+.dark .box .bounce {
+  animation: bounce 1.5s;
+}
+@keyframes bounce {
+  0%,100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+}
+
+.light {
+  width: 100%;
+  height: 100vh;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.light .box {
+  width: 200px;
+  padding: 20px;
+  box-shadow: 0 4px 10px gray;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  transition: all ease-in 0.25s;
+}
+.light .box button {
+  width: 100%;
+  padding: 8px 20px;
+  background: black;
+  border: 2px solid black;
+  color: white;
+  border-radius: 5px;
+  font-size: 1.25em;
+  font-weight: 550;
+  cursor: pointer;
+  transition: all ease-in 0.25s;
+}
+.light .box button:active {
+  scale: 0.9;
+}
+.light .box i {
+  font-weight: 550;
+  font-size: 3.25em;
+  color: black;
+  transition: all ease-in 0.25s;
+  animation: bounce 1.5s;
+}
+.light .box .bounce {
+  animation: bounce linear 1.5s;
+}
+@keyframes bounce {
+  0%,100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-150px);
+  }
+}
